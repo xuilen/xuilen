@@ -63,12 +63,14 @@
 
 | 项目 | 已合并的改进 | PR |
 | :--- | :--- | :--- |
+| **Piper** | HTTP `/download` 返回实际落盘的规范语音名称，修复别名下载后 `/synthesize` 回退默认音色 | [#358](https://github.com/OHF-Voice/piper1-gpl/pull/358) |
+| **Piper** | 用 `Path.stem` 与 `removesuffix` 替代 `rstrip`，修复 HTTP 接口模型名被按字符集截断与碰撞 | [#334](https://github.com/OHF-Voice/piper1-gpl/pull/334) |
 | **DeerFlow** | Serply 搜索复用统一参数转换逻辑，处理布尔值、小数等输入边界 | [#7872](https://github.com/bytedance/deer-flow/pull/7872) |
 | **DeerFlow** | 为文件读取测试固定 LF 换行，避免 Windows 换行转换影响断言 | [#6949](https://github.com/bytedance/deer-flow/pull/6949) |
 | **Folio** | 清理流式 Markdown 测试挂载，防护定时器回调，修复测试环境销毁后的异常 | [#323](https://github.com/helsome/folio/pull/323) |
 | **DeerFlow** | 同步中文 README 的功能说明与导航链接 | [#6947](https://github.com/bytedance/deer-flow/pull/6947) |
 
-<sub>以上合并状态核验于 2026-11-19。<a href="https://github.com/search?q=is%3Apr+author%3Axuilen+is%3Amerged+-user%3Axuilen&amp;type=pullrequests">查看已合并贡献</a> · <a href="https://github.com/search?q=is%3Apr+author%3Axuilen+is%3Aopen+-user%3Axuilen&amp;type=pullrequests">查看进行中的 PR</a></sub>
+<sub>以上合并状态核验于 2026-11-22。<a href="https://github.com/search?q=is%3Apr+author%3Axuilen+is%3Amerged+-user%3Axuilen&amp;type=pullrequests">查看已合并贡献</a> · <a href="https://github.com/search?q=is%3Apr+author%3Axuilen+is%3Aopen+-user%3Axuilen&amp;type=pullrequests">查看进行中的 PR</a></sub>
 
 ## 🛠️ 项目中使用的技术
 
