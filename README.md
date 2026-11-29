@@ -1,84 +1,113 @@
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/generated/header-dark.svg" />
+  <img src="./assets/generated/header-light.svg" width="100%" alt="xuilen — 把想法做成工具，把改进带回开源。" />
+</picture>
+
+<br />
+
+<a href="https://xuilen.github.io/multiwork/"><img src="https://img.shields.io/badge/multiwork-主页-D9703F?style=flat-square&labelColor=17323F" alt="multiwork 主页" /></a>
+<a href="https://xuilen.github.io/OpenDot/"><img src="https://img.shields.io/badge/OpenDot-主页-4F8A7C?style=flat-square&labelColor=17323F" alt="OpenDot 主页" /></a>
+<a href="https://github.com/search?q=is%3Apr+author%3Axuilen+is%3Amerged+-user%3Axuilen&type=pullrequests"><img src="https://img.shields.io/badge/开源贡献-已合并_PR-C9A04E?style=flat-square&labelColor=17323F" alt="已合并的开源贡献" /></a>
+<a href="mailto:huixie179@gmail.com"><img src="https://img.shields.io/badge/Email-联系我-6A7A80?style=flat-square&labelColor=17323F&logo=gmail&logoColor=white" alt="Email" /></a>
+
+</div>
+
+<br />
+
+### 👋 关于我
+
+你好，我是 **xuilen**，一名个人开发者。我喜欢把日常工作和创作里冒出来的想法，做成真正能用的工具。
+
+```ts
+const xuilen = {
+  building:  ["多 Agent 工作台", "个人 AI 助手", "AI 创作工具"],
+  exploring: ["Agent Runtime", "Harness 工程", "工作区记忆", "MCP", "RAG", "语音合成"],
+  habit:     "在自己的仓库里打磨产品，再把发现的问题修好、提交回上游",
+};
+```
+
+<br />
+
+### 🧩 正在打磨的作品
+
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="xuilen — Building useful things. 个人开发者 · AI 工具 · 开源实践" />
+  <a href="https://github.com/xuilen/multiwork"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/generated/card-multiwork-dark.svg" /><img src="./assets/generated/card-multiwork-light.svg" width="49%" alt="multiwork — 一个本地工作台，放下多个 AI Agent" /></picture></a>
+  <a href="https://github.com/xuilen/OpenDot"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/generated/card-opendot-dark.svg" /><img src="./assets/generated/card-opendot-light.svg" width="49%" alt="OpenDot — 能对话，也能持续接受委托的助手" /></picture></a>
+  <a href="https://github.com/xuilen/scenecraft"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/generated/card-scenecraft-dark.svg" /><img src="./assets/generated/card-scenecraft-light.svg" width="49%" alt="一幕成戏 SceneCraft — 从一句话点子，到一场可打磨的戏" /></picture></a>
+  <a href="https://github.com/xuilen/Multi-speaker-speech-synthesis"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/generated/card-multi-speaker-speech-synthesis-dark.svg" /><img src="./assets/generated/card-multi-speaker-speech-synthesis-light.svg" width="49%" alt="多角色有声书工坊 — 让小说里的每个角色，有自己的声音" /></picture></a>
+</p>
+
+<br />
+
+### 🔧 开源足迹
+
+我从具体问题入手参与上游维护：参数边界、跨平台测试、界面生命周期、兼容性和文档一致性。
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/generated/stats-dark.svg" />
+    <img src="./assets/generated/stats-light.svg" width="100%" alt="开源足迹统计" />
+  </picture>
 </p>
 
 <p align="center">
-  <strong>把想法做成工具，把改进带回开源。</strong><br />
-  <sub>Personal tools. Creative workflows. Open-source contributions.</sub>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/generated/upstream-dark.svg" />
+    <img src="./assets/generated/upstream-light.svg" width="100%" alt="参与过的上游开源项目" />
+  </picture>
 </p>
+
+<!-- FOOTPRINT:START -->
+| 项目 | 已合并的改进 | PR | 合并日期 |
+| :--- | :--- | :--- | :--- |
+| **OHF-Voice/piper1-gpl** | Return canonical voice names from HTTP downloads | [#358](https://github.com/OHF-Voice/piper1-gpl/pull/358) | 2026-11-19 |
+| **OHF-Voice/piper1-gpl** | fix(http): preserve full voice names in API responses | [#334](https://github.com/OHF-Voice/piper1-gpl/pull/334) | 2026-11-19 |
+| **bytedance/deer-flow** | fix(serply): delegate max_results coercion to shared owner (#7869) | [#7872](https://github.com/bytedance/deer-flow/pull/7872) | 2026-11-10 |
+| **bytedance/deer-flow** | docs(readme-zh): sync website case studies, infoquest timeouts, browserless captures and fix sister projects toc link | [#6947](https://github.com/bytedance/deer-flow/pull/6947) | 2026-10-19 |
+| **helsome/folio** | fix(ui): 卸载流式 Markdown 测试根节点并防护定时器回调 | [#323](https://github.com/helsome/folio/pull/323) | 2026-10-18 |
+| **bytedance/deer-flow** | test(backend): preserve LF endings in read_file fixtures on Windows (#6438) | [#6949](https://github.com/bytedance/deer-flow/pull/6949) | 2026-10-16 |
+
+<details>
+<summary><b>正在审核中的 43 个 PR</b>（点击展开）</summary>
+<br />
+
+- **strands-agents/harness-sdk** · [fix(agent): re-ask model on empty toolUse stop before throwing (TS pa…](https://github.com/strands-agents/harness-sdk/pull/6619)
+- **MoonshotAI/kimi-code** · [fix(web): handle EACCES from os.networkInterfaces() on restricted platforms](https://github.com/MoonshotAI/kimi-code/pull/5684)
+- **google/adk-python** · [fix(optimization): preserve shared agents across levels, planner thinking fields, and reject duplicate names](https://github.com/google/adk-python/pull/8423)
+- **google/adk-python** · [fix(a2a): publish canceled status before re-raising CancelledError](https://github.com/google/adk-python/pull/8422)
+- **strands-agents/harness-sdk** · [fix(bidi): raise ConnectionError when Nova Sonic closes open stream](https://github.com/strands-agents/harness-sdk/pull/6615)
+- **pipecat-ai/pipecat** · [fix(workers): do not defer frames from tasks spawned by completed @tool calls](https://github.com/pipecat-ai/pipecat/pull/7043)
+- **pipecat-ai/pipecat** · [fix(aggregators): do not block sync tool result on async sibling in same group](https://github.com/pipecat-ai/pipecat/pull/7042)
+- **pipecat-ai/pipecat** · [fix(stt): respect STTMuteFrame in SegmentedSTTService](https://github.com/pipecat-ai/pipecat/pull/7041)
+- **strands-agents/harness-sdk** · [fix(harness): add per-model OpenAI GPT-6 effort tables in harness-py,…](https://github.com/strands-agents/harness-sdk/pull/6567)
+- **strands-agents/harness-sdk** · [fix(mcp): include mcp 2.x Transport protocol in MCPTransport type alias](https://github.com/strands-agents/harness-sdk/pull/6566)
+- **strands-agents/harness-sdk** · [fix(context): replay summaries on the routed model of the agent&#x27;s lat…](https://github.com/strands-agents/harness-sdk/pull/6554)
+- **strands-agents/harness-sdk** · [fix(ts): isolate per-agent archive in offload strategies instead of s…](https://github.com/strands-agents/harness-sdk/pull/6553)
+- …以及另外 31 个，[查看全部](https://github.com/search?q=is%3Apr+author%3Axuilen+is%3Aopen+-user%3Axuilen&type=pullrequests)
+
+</details>
+<!-- FOOTPRINT:END -->
+
+<sub>以上数据由 <a href="./.github/workflows/profile.yml">GitHub Actions</a> 每天从 GitHub API 自动生成。</sub>
+
+<br />
+
+### 🛠️ 常用技术
 
 <p align="center">
-  <a href="https://github.com/xuilen/multiwork">multiwork</a> ·
-  <a href="https://github.com/xuilen/OpenDot">OpenDot</a> ·
-  <a href="https://github.com/xuilen/scenecraft">SceneCraft</a> ·
-  <a href="https://github.com/xuilen/Multi-speaker-speech-synthesis">有声书工坊</a>
+  <img src="https://skillicons.dev/icons?i=ts,js,python,react,nextjs,vue,nodejs,electron,sqlite,docker,git,linux&perline=12" alt="TypeScript, JavaScript, Python, React, Next.js, Vue, Node.js, Electron, SQLite, Docker, Git, Linux" />
 </p>
 
-## 👋 关于我
+<br />
 
-你好，我是 **xuilen**。我喜欢把日常工作和创作中的想法做成能用的工具，最近主要在做 **AI 工作台、个人助手和创作工具**。
-
-我的项目围绕两个问题展开：怎样让多个 Agent 更方便地一起工作，以及怎样让 AI 融入写作、配音这些具体流程。我在自己的仓库中持续改进产品，也向上游提交问题修复、测试和文档更新。
-
-## 🧩 正在打磨的作品
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>01 · multiwork</h3>
-      <p><strong>一个本地工作台，放下多个 AI Agent。</strong></p>
-      <p>把原生 AI CLI 和模型 API 放进同一对话，支持并发回答、顺序协作与自动讨论，查看各自回复和可用的 Token 用量。</p>
-      <p><sub>JavaScript · Electron · 本地优先<br />基于 Meldwork 维护的发行版；提供 Windows v1.1.0 预发布包。</sub></p>
-      <p><a href="https://github.com/xuilen/multiwork">查看源码 ↗</a> · <a href="https://xuilen.github.io/multiwork/">项目主页</a> · <a href="https://github.com/xuilen/multiwork/releases/tag/v1.1.0">下载</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>02 · OpenDot</h3>
-      <p><strong>可以对话，也可以持续接受委托的助手。</strong></p>
-      <p>可自托管的个人 AI 助手与团队工作台，在对话中查找工作区记忆、安排每周任务、查看进展并处理执行审批。</p>
-      <p><sub>TypeScript · React · Node.js · SQLite<br />基于 OpenDot 源码快照持续改进，保留 Miniclaw contributors 署名。</sub></p>
-      <p><a href="https://github.com/xuilen/OpenDot">查看源码 ↗</a> · <a href="https://xuilen.github.io/OpenDot/">项目主页</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>03 · 一幕成戏 SceneCraft</h3>
-      <p><strong>从一句话点子，到一场可以反复打磨的戏。</strong></p>
-      <p>面向个人短剧创作者的单场戏工作台：选择冲突、生成初稿，对选中段落提出修改，比较后接受，支持撤销与稿件导出。</p>
-      <p><sub>TypeScript · Next.js · React · Zustand<br />提供缓存示例；自定义创作需配置模型服务。</sub></p>
-      <p><a href="https://github.com/xuilen/scenecraft">查看源码与体验入口 ↗</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>04 · 多角色有声书工坊</h3>
-      <p><strong>让小说中的不同角色，有各自的声音。</strong></p>
-      <p>围绕中文 TXT / EPUB 小说，串联对白提取、角色与音色配置、TTS 合成和音频导出，提供网页工坊与命令行入口。</p>
-      <p><sub>Python · JavaScript · LLM · TTS<br />项目名：Multi-speaker-speech-synthesis</sub></p>
-      <p><a href="https://github.com/xuilen/Multi-speaker-speech-synthesis">查看源码与使用说明 ↗</a></p>
-    </td>
-  </tr>
-</table>
-
-## 🔧 开源贡献
-
-我也从具体问题入手参与上游维护：参数边界、跨平台测试、界面生命周期和文档一致性。
-
-| 项目 | 已合并的改进 | PR |
-| :--- | :--- | :--- |
-| **Piper** | HTTP `/download` 返回实际落盘的规范语音名称，修复别名下载后 `/synthesize` 回退默认音色 | [#358](https://github.com/OHF-Voice/piper1-gpl/pull/358) |
-| **Piper** | 用 `Path.stem` 与 `removesuffix` 替代 `rstrip`，修复 HTTP 接口模型名被按字符集截断与碰撞 | [#334](https://github.com/OHF-Voice/piper1-gpl/pull/334) |
-| **DeerFlow** | Serply 搜索复用统一参数转换逻辑，处理布尔值、小数等输入边界 | [#7872](https://github.com/bytedance/deer-flow/pull/7872) |
-| **DeerFlow** | 为文件读取测试固定 LF 换行，避免 Windows 换行转换影响断言 | [#6949](https://github.com/bytedance/deer-flow/pull/6949) |
-| **Folio** | 清理流式 Markdown 测试挂载，防护定时器回调，修复测试环境销毁后的异常 | [#323](https://github.com/helsome/folio/pull/323) |
-| **DeerFlow** | 同步中文 README 的功能说明与导航链接 | [#6947](https://github.com/bytedance/deer-flow/pull/6947) |
-
-<sub>以上合并状态核验于 2026-11-22。<a href="https://github.com/search?q=is%3Apr+author%3Axuilen+is%3Amerged+-user%3Axuilen&amp;type=pullrequests">查看已合并贡献</a> · <a href="https://github.com/search?q=is%3Apr+author%3Axuilen+is%3Aopen+-user%3Axuilen&amp;type=pullrequests">查看进行中的 PR</a></sub>
-
-## 🛠️ 项目中使用的技术
-
-`TypeScript` · `JavaScript` · `Python` · `React` · `Next.js` · `Node.js` · `Electron` · `SQLite`
-
-近期关注：**Agent Runtime、Harness 工程、工作区记忆机制、MCP 协议、RAG 解析、多 Agent 协作、AI 创作流程**。
-
----
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xuilen/xuilen/output/snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/xuilen/xuilen/output/snake-light.svg" width="100%" alt="贡献图上的小蛇" />
+  </picture>
+</p>
 
 <p align="center">
   欢迎试用、提 Issue，或者一起把工具打磨得更好。<br />
