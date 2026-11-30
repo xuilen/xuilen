@@ -70,22 +70,22 @@ const xuilen = {
 | **bytedance/deer-flow** | test(backend): preserve LF endings in read_file fixtures on Windows (#6438) | [#6949](https://github.com/bytedance/deer-flow/pull/6949) | 2026-10-16 |
 
 <details>
-<summary><b>正在审核中的 43 个 PR</b>（点击展开）</summary>
+<summary><b>正在审核中的 63 个 PR</b>（点击展开）</summary>
 <br />
 
-- **strands-agents/harness-sdk** · [fix(agent): re-ask model on empty toolUse stop before throwing (TS pa…](https://github.com/strands-agents/harness-sdk/pull/6619)
-- **MoonshotAI/kimi-code** · [fix(web): handle EACCES from os.networkInterfaces() on restricted platforms](https://github.com/MoonshotAI/kimi-code/pull/5684)
-- **google/adk-python** · [fix(optimization): preserve shared agents across levels, planner thinking fields, and reject duplicate names](https://github.com/google/adk-python/pull/8423)
-- **google/adk-python** · [fix(a2a): publish canceled status before re-raising CancelledError](https://github.com/google/adk-python/pull/8422)
-- **strands-agents/harness-sdk** · [fix(bidi): raise ConnectionError when Nova Sonic closes open stream](https://github.com/strands-agents/harness-sdk/pull/6615)
-- **pipecat-ai/pipecat** · [fix(workers): do not defer frames from tasks spawned by completed @tool calls](https://github.com/pipecat-ai/pipecat/pull/7043)
-- **pipecat-ai/pipecat** · [fix(aggregators): do not block sync tool result on async sibling in same group](https://github.com/pipecat-ai/pipecat/pull/7042)
-- **pipecat-ai/pipecat** · [fix(stt): respect STTMuteFrame in SegmentedSTTService](https://github.com/pipecat-ai/pipecat/pull/7041)
-- **strands-agents/harness-sdk** · [fix(harness): add per-model OpenAI GPT-6 effort tables in harness-py,…](https://github.com/strands-agents/harness-sdk/pull/6567)
-- **strands-agents/harness-sdk** · [fix(mcp): include mcp 2.x Transport protocol in MCPTransport type alias](https://github.com/strands-agents/harness-sdk/pull/6566)
-- **strands-agents/harness-sdk** · [fix(context): replay summaries on the routed model of the agent&#x27;s lat…](https://github.com/strands-agents/harness-sdk/pull/6554)
-- **strands-agents/harness-sdk** · [fix(ts): isolate per-agent archive in offload strategies instead of s…](https://github.com/strands-agents/harness-sdk/pull/6553)
-- …以及另外 31 个，[查看全部](https://github.com/search?q=is%3Apr+author%3Axuilen+is%3Aopen+-user%3Axuilen&type=pullrequests)
+- **strands-agents/harness-sdk** · [fix(guardrails): redact contiguous trailing user-role messages on inp…](https://github.com/strands-agents/harness-sdk/pull/6637)
+- **MoonshotAI/kimi-code** · [fix(agent-core-v2): cascade TaskStop and timeout to active child tasks of subagents](https://github.com/MoonshotAI/kimi-code/pull/5728)
+- **MoonshotAI/kimi-code** · [fix(core): classify Kimi 403 quota exhaustion as quota_exhausted instead of auth](https://github.com/MoonshotAI/kimi-code/pull/5727)
+- **MoonshotAI/kimi-code** · [fix(tower): resolve explicit mission_id when spawning reviewers](https://github.com/MoonshotAI/kimi-code/pull/5726)
+- **strands-agents/harness-sdk** · [feat(mcp): add startupTimeout option for McpClient connect/initialize](https://github.com/strands-agents/harness-sdk/pull/6633)
+- **strands-agents/harness-sdk** · [fix(decisions): reject empty or whitespace-only modelId in System One…](https://github.com/strands-agents/harness-sdk/pull/6632)
+- **strands-agents/harness-sdk** · [feat(cedar): reset call counts for all tracked agents when no agent i…](https://github.com/strands-agents/harness-sdk/pull/6631)
+- **MoonshotAI/kimi-code** · [fix(acp-server): render content-part array tool results as native ACP blocks](https://github.com/MoonshotAI/kimi-code/pull/5703)
+- **strands-agents/harness-sdk** · [feat(context-manager): accept float shares for contextUtilization in …](https://github.com/strands-agents/harness-sdk/pull/6630)
+- **strands-agents/harness-sdk** · [fix(web-fetch): escape line-start block markers and fence pre blocks …](https://github.com/strands-agents/harness-sdk/pull/6629)
+- **strands-agents/harness-sdk** · [fix(storage): enforce private permissions and refuse symlinks in Pyth…](https://github.com/strands-agents/harness-sdk/pull/6628)
+- **MoonshotAI/kimi-code** · [fix(vscode): reclaim orphaned active prompt after stale idle timeout](https://github.com/MoonshotAI/kimi-code/pull/5702)
+- …以及另外 51 个，[查看全部](https://github.com/search?q=is%3Apr+author%3Axuilen+is%3Aopen+-user%3Axuilen&type=pullrequests)
 
 </details>
 <!-- FOOTPRINT:END -->
