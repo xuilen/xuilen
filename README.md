@@ -71,9 +71,11 @@ const xuilen = {
 | **bytedance/deer-flow** | test(backend): preserve LF endings in read_file fixtures on Windows (#6438) | [#6949](https://github.com/bytedance/deer-flow/pull/6949) | 2026-10-16 |
 
 <details>
-<summary><b>正在审核中的 69 个 PR</b>（点击展开）</summary>
+<summary><b>正在审核中的 71 个 PR</b>（点击展开）</summary>
 <br />
 
+- **strands-agents/harness-sdk** · [fix(mcp): place OpenTelemetry trace context in params._meta instead of arguments](https://github.com/strands-agents/harness-sdk/pull/6692)
+- **livekit/agents** · [fix(ipc): isolate exceptions across job shutdown callbacks](https://github.com/livekit/agents/pull/8899)
 - **strands-agents/harness-sdk** · [docs(context-management): use block_threshold and context_utilization…](https://github.com/strands-agents/harness-sdk/pull/6673)
 - **pipecat-ai/pipecat** · [fix(websocket): upmix mono PCM to stereo when audio_out_channels=2](https://github.com/pipecat-ai/pipecat/pull/7087)
 - **strands-agents/harness-sdk** · [feat(harness-ts): map Amazon and Mistral Bedrock families to small we…](https://github.com/strands-agents/harness-sdk/pull/6666)
@@ -84,9 +86,7 @@ const xuilen = {
 - **strands-agents/harness-sdk** · [fix(guardrails): redact contiguous trailing user-role messages on inp…](https://github.com/strands-agents/harness-sdk/pull/6637)
 - **MoonshotAI/kimi-code** · [fix(agent-core-v2): cascade TaskStop and timeout to active child tasks of subagents](https://github.com/MoonshotAI/kimi-code/pull/5728)
 - **MoonshotAI/kimi-code** · [fix(core): classify Kimi 403 quota exhaustion as quota_exhausted instead of auth](https://github.com/MoonshotAI/kimi-code/pull/5727)
-- **MoonshotAI/kimi-code** · [fix(tower): resolve explicit mission_id when spawning reviewers](https://github.com/MoonshotAI/kimi-code/pull/5726)
-- **strands-agents/harness-sdk** · [feat(mcp): add startupTimeout option for McpClient connect/initialize](https://github.com/strands-agents/harness-sdk/pull/6633)
-- …以及另外 57 个，[查看全部](https://github.com/search?q=is%3Apr+author%3Axuilen+is%3Aopen+-user%3Axuilen&type=pullrequests)
+- …以及另外 59 个，[查看全部](https://github.com/search?q=is%3Apr+author%3Axuilen+is%3Aopen+-user%3Axuilen&type=pullrequests)
 
 </details>
 <!-- FOOTPRINT:END -->
