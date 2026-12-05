@@ -74,6 +74,7 @@ const xuilen = {
 <summary><b>正在审核中的 70 个 PR</b>（点击展开）</summary>
 <br />
 
+- **strands-agents/harness-sdk** · [fix(mcp): handle TypeScript SDK -32001 session-not-found code in auto_reconnect](https://github.com/strands-agents/harness-sdk/pull/6732)
 - **pipecat-ai/pipecat** · [fix(turns): re-arm UserIdleController after silent function call results](https://github.com/pipecat-ai/pipecat/pull/7138)
 - **strands-agents/harness-sdk** · [fix(mcp): place OpenTelemetry trace context in params._meta instead of arguments](https://github.com/strands-agents/harness-sdk/pull/6692)
 - **strands-agents/harness-sdk** · [docs(context-management): use block_threshold and context_utilization…](https://github.com/strands-agents/harness-sdk/pull/6673)
@@ -85,7 +86,6 @@ const xuilen = {
 - **MoonshotAI/kimi-code** · [fix(kap-server): allow bracketed IPv6 literal Host headers in host check](https://github.com/MoonshotAI/kimi-code/pull/5755)
 - **strands-agents/harness-sdk** · [fix(guardrails): redact contiguous trailing user-role messages on inp…](https://github.com/strands-agents/harness-sdk/pull/6637)
 - **MoonshotAI/kimi-code** · [fix(agent-core-v2): cascade TaskStop and timeout to active child tasks of subagents](https://github.com/MoonshotAI/kimi-code/pull/5728)
-- **MoonshotAI/kimi-code** · [fix(core): classify Kimi 403 quota exhaustion as quota_exhausted instead of auth](https://github.com/MoonshotAI/kimi-code/pull/5727)
 - …以及另外 58 个，[查看全部](https://github.com/search?q=is%3Apr+author%3Axuilen+is%3Aopen+-user%3Axuilen&type=pullrequests)
 
 </details>
