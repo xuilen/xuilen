@@ -7,7 +7,7 @@
 <rect x=".5" y=".5" width="859" height="175" rx="16" fill="#FBF9F4" stroke="#E7E3D9"/>
 <text x="28" y="40" fill="#17323F" font-family="'Inter','Segoe UI',-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="15" font-weight="700">开源足迹</text>
 <text x="96" y="40" fill="#6A7A80" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="11.5">open-source footprint</text>
-<text x="832" y="40" text-anchor="end" fill="#A9B3B4" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10.5">auto-updated 2026-12-06</text>
+<text x="832" y="40" text-anchor="end" fill="#A9B3B4" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10.5">auto-updated 2026-12-07</text>
 <text x="28" y="98" fill="#17323F" font-family="'Inter','Segoe UI',-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="34" font-weight="750" letter-spacing="-1">7</text>
 <text x="28" y="122" fill="#17323F" font-family="'Inter','Segoe UI',-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="13" font-weight="600">已合并 PR</text>
 <text x="28" y="140" fill="#6A7A80" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10.5">merged upstream</text><text x="160" y="98" fill="#17323F" font-family="'Inter','Segoe UI',-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="34" font-weight="750" letter-spacing="-1">70</text>
