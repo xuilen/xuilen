@@ -68,7 +68,7 @@ const xuilen = {
 | **bytedance/deer-flow** | fix(serply): delegate max_results coercion to shared owner (#7869) | [#7872](https://github.com/bytedance/deer-flow/pull/7872) | 2026-11-10 |
 
 <details>
-<summary><b>正在审核中的 67 个 PR</b>（点击展开）</summary>
+<summary><b>正在审核中的 58 个 PR</b>（点击展开）</summary>
 <br />
 
 - **strands-agents/harness-sdk** · [fix(decisions): move question text to tool description and categorize classifier answer rejections](https://github.com/strands-agents/harness-sdk/pull/6832)
@@ -83,7 +83,7 @@ const xuilen = {
 - **MoonshotAI/kimi-code** · [fix(kap-server): allow bracketed IPv6 literal Host headers in host check](https://github.com/MoonshotAI/kimi-code/pull/5755)
 - **strands-agents/harness-sdk** · [fix(guardrails): redact contiguous trailing user-role messages on inp…](https://github.com/strands-agents/harness-sdk/pull/6637)
 - **MoonshotAI/kimi-code** · [fix(agent-core-v2): cascade TaskStop and timeout to active child tasks of subagents](https://github.com/MoonshotAI/kimi-code/pull/5728)
-- …以及另外 55 个，[查看全部](https://github.com/search?q=is%3Apr+author%3Axuilen+is%3Aopen+-user%3Axuilen&type=pullrequests)
+- …以及另外 46 个，[查看全部](https://github.com/search?q=is%3Apr+author%3Axuilen+is%3Aopen+-user%3Axuilen&type=pullrequests)
 
 </details>
 <!-- FOOTPRINT:END -->
