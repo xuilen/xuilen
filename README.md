@@ -68,12 +68,10 @@ const xuilen = {
 | **bytedance/deer-flow** | fix(serply): delegate max_results coercion to shared owner (#7869) | [#7872](https://github.com/bytedance/deer-flow/pull/7872) | 2026-11-10 |
 
 <details>
-<summary><b>正在审核中的 58 个 PR</b>（点击展开）</summary>
+<summary><b>正在审核中的 55 个 PR</b>（点击展开）</summary>
 <br />
 
 - **strands-agents/harness-sdk** · [fix(decisions): move question text to tool description and categorize classifier answer rejections](https://github.com/strands-agents/harness-sdk/pull/6832)
-- **modelcontextprotocol/python-sdk** · [fix(prompts): return INVALID_PARAMS (-32602) for invalid or extra pro…](https://github.com/modelcontextprotocol/python-sdk/pull/3989)
-- **modelcontextprotocol/python-sdk** · [fix(resources): preserve original line endings when reading FileResource text](https://github.com/modelcontextprotocol/python-sdk/pull/3988)
 - **pipecat-ai/pipecat** · [fix(turns): re-arm UserIdleController after silent function call results](https://github.com/pipecat-ai/pipecat/pull/7138)
 - **strands-agents/harness-sdk** · [fix(mcp): place OpenTelemetry trace context in params._meta instead of arguments](https://github.com/strands-agents/harness-sdk/pull/6692)
 - **pipecat-ai/pipecat** · [fix(websocket): upmix mono PCM to stereo when audio_out_channels=2](https://github.com/pipecat-ai/pipecat/pull/7087)
@@ -83,7 +81,9 @@ const xuilen = {
 - **MoonshotAI/kimi-code** · [fix(kap-server): allow bracketed IPv6 literal Host headers in host check](https://github.com/MoonshotAI/kimi-code/pull/5755)
 - **strands-agents/harness-sdk** · [fix(guardrails): redact contiguous trailing user-role messages on inp…](https://github.com/strands-agents/harness-sdk/pull/6637)
 - **MoonshotAI/kimi-code** · [fix(agent-core-v2): cascade TaskStop and timeout to active child tasks of subagents](https://github.com/MoonshotAI/kimi-code/pull/5728)
-- …以及另外 46 个，[查看全部](https://github.com/search?q=is%3Apr+author%3Axuilen+is%3Aopen+-user%3Axuilen&type=pullrequests)
+- **MoonshotAI/kimi-code** · [fix(core): classify Kimi 403 quota exhaustion as quota_exhausted instead of auth](https://github.com/MoonshotAI/kimi-code/pull/5727)
+- **MoonshotAI/kimi-code** · [fix(tower): resolve explicit mission_id when spawning reviewers](https://github.com/MoonshotAI/kimi-code/pull/5726)
+- …以及另外 43 个，[查看全部](https://github.com/search?q=is%3Apr+author%3Axuilen+is%3Aopen+-user%3Axuilen&type=pullrequests)
 
 </details>
 <!-- FOOTPRINT:END -->

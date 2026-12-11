@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="176" viewBox="0 0 860 176" fill="none" role="img" aria-label="开源足迹：4 个已合并 PR，58 个审核中，参与 19 个上游项目">
-<title>开源足迹：4 个已合并 PR，58 个审核中，参与 19 个上游项目</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="176" viewBox="0 0 860 176" fill="none" role="img" aria-label="开源足迹：4 个已合并 PR，55 个审核中，参与 18 个上游项目">
+<title>开源足迹：4 个已合并 PR，55 个审核中，参与 18 个上游项目</title>
 <defs>
   <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" stroke="#17323F" stroke-opacity=".045"/></pattern>
   <linearGradient id="fill" x1="0" y1="62" x2="0" y2="140" gradientUnits="userSpaceOnUse"><stop stop-color="#D9703F" stop-opacity=".28"/><stop offset="1" stop-color="#D9703F" stop-opacity="0"/></linearGradient>
@@ -7,12 +7,12 @@
 <rect x=".5" y=".5" width="859" height="175" rx="16" fill="#FBF9F4" stroke="#E7E3D9"/>
 <text x="28" y="40" fill="#17323F" font-family="'Inter','Segoe UI',-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="15" font-weight="700">开源足迹</text>
 <text x="96" y="40" fill="#6A7A80" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="11.5">open-source footprint</text>
-<text x="832" y="40" text-anchor="end" fill="#A9B3B4" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10.5">auto-updated 2026-12-10</text>
+<text x="832" y="40" text-anchor="end" fill="#A9B3B4" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10.5">auto-updated 2026-12-11</text>
 <text x="28" y="98" fill="#17323F" font-family="'Inter','Segoe UI',-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="34" font-weight="750" letter-spacing="-1">4</text>
 <text x="28" y="122" fill="#17323F" font-family="'Inter','Segoe UI',-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="13" font-weight="600">已合并 PR</text>
-<text x="28" y="140" fill="#6A7A80" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10.5">merged upstream</text><text x="160" y="98" fill="#17323F" font-family="'Inter','Segoe UI',-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="34" font-weight="750" letter-spacing="-1">58</text>
+<text x="28" y="140" fill="#6A7A80" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10.5">merged upstream</text><text x="160" y="98" fill="#17323F" font-family="'Inter','Segoe UI',-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="34" font-weight="750" letter-spacing="-1">55</text>
 <text x="160" y="122" fill="#17323F" font-family="'Inter','Segoe UI',-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="13" font-weight="600">审核中 PR</text>
-<text x="160" y="140" fill="#6A7A80" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10.5">in review</text><path d="M144 72V144" stroke="#E7E3D9"/><text x="292" y="98" fill="#17323F" font-family="'Inter','Segoe UI',-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="34" font-weight="750" letter-spacing="-1">19</text>
+<text x="160" y="140" fill="#6A7A80" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10.5">in review</text><path d="M144 72V144" stroke="#E7E3D9"/><text x="292" y="98" fill="#17323F" font-family="'Inter','Segoe UI',-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="34" font-weight="750" letter-spacing="-1">18</text>
 <text x="292" y="122" fill="#17323F" font-family="'Inter','Segoe UI',-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="13" font-weight="600">参与的上游项目</text>
 <text x="292" y="140" fill="#6A7A80" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10.5">upstream projects</text><path d="M276 72V144" stroke="#E7E3D9"/><text x="424" y="98" fill="#17323F" font-family="'Inter','Segoe UI',-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="34" font-weight="750" letter-spacing="-1">203</text>
 <text x="424" y="122" fill="#17323F" font-family="'Inter','Segoe UI',-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="13" font-weight="600">近一年贡献</text>
