@@ -68,7 +68,7 @@ const xuilen = {
 | **bytedance/deer-flow** | fix(serply): delegate max_results coercion to shared owner (#7869) | [#7872](https://github.com/bytedance/deer-flow/pull/7872) | 2026-11-10 |
 
 <details>
-<summary><b>正在审核中的 55 个 PR</b>（点击展开）</summary>
+<summary><b>正在审核中的 52 个 PR</b>（点击展开）</summary>
 <br />
 
 - **strands-agents/harness-sdk** · [fix(decisions): move question text to tool description and categorize classifier answer rejections](https://github.com/strands-agents/harness-sdk/pull/6832)
@@ -83,7 +83,7 @@ const xuilen = {
 - **MoonshotAI/kimi-code** · [fix(agent-core-v2): cascade TaskStop and timeout to active child tasks of subagents](https://github.com/MoonshotAI/kimi-code/pull/5728)
 - **MoonshotAI/kimi-code** · [fix(core): classify Kimi 403 quota exhaustion as quota_exhausted instead of auth](https://github.com/MoonshotAI/kimi-code/pull/5727)
 - **MoonshotAI/kimi-code** · [fix(tower): resolve explicit mission_id when spawning reviewers](https://github.com/MoonshotAI/kimi-code/pull/5726)
-- …以及另外 43 个，[查看全部](https://github.com/search?q=is%3Apr+author%3Axuilen+is%3Aopen+-user%3Axuilen&type=pullrequests)
+- …以及另外 40 个，[查看全部](https://github.com/search?q=is%3Apr+author%3Axuilen+is%3Aopen+-user%3Axuilen&type=pullrequests)
 
 </details>
 <!-- FOOTPRINT:END -->
